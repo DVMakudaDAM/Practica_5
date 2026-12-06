@@ -4,3 +4,5 @@
 Dos capturas que muestran la comparativa del escenario en la rama escenario-inicial con el de la main. Vemos que ha bajado la memoria, los draw calls y el conteo de polis. Los FPS no han bajado, pero eso se debe a la calidad normal del escenario.
 No podia meter un escenario con más poligonos, ya que siempre que lo intentaba, Unreal cerraba el editor automáticamente.
 4 Commits: Creación de rama escenario-inicial, actualización del main, creación de LODs, iluminación y texturas y el README.
+
+Escenario usado: https://sketchfab.com/3d-models/girls-frontline-2-exilium-dormitory-ae87e285656d491883d0c7bbd5ea8aff
